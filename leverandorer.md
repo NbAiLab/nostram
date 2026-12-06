@@ -23,3 +23,6 @@ __[Skriveriet.no](https://skriveriet.no)__ tilbyr transkripsjonstjenester av lyd
 
 ## norsk-tale
 [norsk-tale](https://github.com/avalyset/norsk-tale) er et gratis, åpent tillegg (Apache-2.0) til Claude Code som gir norsk diktering og transkribering av lydfiler med NB-Whisper. Talegjenkjenningen kjører lokalt med whisper.cpp, og lyden forlater ikke maskinen. Tillegget har valg mellom bokmål og nynorsk, og en deterministisk retting av egennavn med logg over hver endring. Testet på macOS. Arkivert med DOI [10.5281/zenodo.23473248](https://doi.org/10.5281/zenodo.23473248).
+
+## Skald
+[Skald](https://skald.icebit.app) er en gratis app med åpen kildekode (MIT) for Mac med Apple Silicon, Windows og Linux som lar deg diktere tekst direkte inn i alle programmer: hold inne en tast, snakk og slipp, så settes teksten inn der markøren står. Talegjenkjenningen kjører lokalt med NB-Whisper, og lyden forlater ikke maskinen. Skald skriver bokmål eller nynorsk, kan lære egne ord og navn, og har NB-ASR Bokfink og Nordlyd som valgfrie modeller i beta. Kildekoden ligger på [GitHub](https://github.com/icebit-no/skald).
